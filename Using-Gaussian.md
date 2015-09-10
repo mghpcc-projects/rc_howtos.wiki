@@ -1,10 +1,3 @@
-<strong>Starting up an Interactive Session</strong>
-<p>To run Gaussian, you will need to start up an interactive session via SLURM</p>
-> srun --pty -N 1 --exclusive -p defq /bin/bash
-
-<strong>Load the Gaussian Module for c3ddb</strong>
-<p>You will need to add the gaussian module each time you login to c3ddb</p>
-> module add c3ddb/gaussian
 
 <strong>Setting up working directories for Gaussian with c3ddb</strong>
 
@@ -126,3 +119,12 @@ Example asking for 8 CPUs on a node:</p>
 <strong>Diffing log file results</strong>
 <p>The d1 command will diff the files from X to Y and filter out the insignificant differences from the output files.</p>
 >$g09root/g09/tests/d1 X Y
+
+<strong>To run Gaussian in an Interactive Session</strong>
+<p>start up an interactive session via SLURM</p>
+> srun --pty -N 1 --exclusive -p defq /bin/bash
+> # add the module and run as normal
+
+<strong>Load the Gaussian Module for c3ddb</strong>
+<p>You will need to add the gaussian module each time you login to c3ddb</p>
+> module add c3ddb/gaussian
