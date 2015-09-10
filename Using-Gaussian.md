@@ -4,7 +4,6 @@ The following guides were created based on the tutorial found here:
 
 
 
-
 #Running Gaussian from a batch script
 
 Load the Gaussian Module for c3ddb
@@ -93,35 +92,7 @@ The variable PGI_TERM needs to be unset or else it will cause script errors
 >unset PGI_TERM
 
 
-The examples in this guide will use the hexclethane.com file, you can copy and paste the code below into a file and save it as hexclethane.com to run the examples if desired.</p>
-
-<strong>hexclethane.com</strong>
-    
-<pre><code> 
-# HF/MP2 6-31g opt
-
-Ethane
-
-0   1                        
-C1                      
-C2   C1   RCC
-Cl3   C1   RCH   C2   ACCH
-Cl4   C1   RCH   C2   ACCH   Cl3   T1
-Cl5   C1   RCH   C2   ACCH   Cl3   T2
-Cl6   C2   RCH   C1   ACCH   Cl3   T3
-Cl7   C2   RCH   C1   ACCH   Cl6   T4
-Cl8   C2   RCH   C1   ACCH   Cl6   T5
-
-RCH = 1.6
-RCC = 1.2
-ACCH = 115.2
-T1 = 125.0
-T2 = -125.0
-T3 = 185.0
-T4 = 125.0
-T5 = -125.0
-
-</code></pre>
+The example in this guide will use the hexclethane.com file show above.
 
 Run your .com job file and produce a log file
 
@@ -129,5 +100,6 @@ Run your .com job file and produce a log file
 >g09 < hexclethane.com | tee /home/$USER/gaussianwork/hexclethane.log
 
 
-##Here is a useful link for running test jobs with Gaussian:
+##Here is a good reference for running Gaussian tests:
 >http://www.gaussian.com/g_tech/g_ur/m_testjobs.htm
+
