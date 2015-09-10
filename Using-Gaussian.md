@@ -53,7 +53,7 @@ T5 = -125.0
 
 <p> You can automate this process to an extent by creating a simple script similar to the one below.</p>
 
-<pre><code>
+<pre>
 
 #!/bin/bash
 
@@ -64,10 +64,11 @@ T5 = -125.0
 #SBATCH --mem-per-cpu=1G
 #SBATCH --partition defq
 
+unset PGI_TERM
+module add c3ddb/gaussian
+g09 &lt; hexclethane.com | tee /home/$USER/gaussianwork/hexclethane.log
 
-g09 < hexclethane.com | tee /home/$USER/gaussianwork/hexclethane.log
-
-</code></pre>
+</pre>
 
 <p> This simple script when filled out with the appropriate user data will run your com file and place a copy of the log file into a directory of your choice. </p>
 
