@@ -1,6 +1,7 @@
 
 The following guides were created based on the tutorial found here:
->www.uio.no/english/services/it/research/hpc/abel/help/software/Gaussian.htmlt
+>www.uio.no/english/services/it/research/hpc/abel/help/software/Gaussian.html
+
 
 
 
@@ -126,3 +127,7 @@ Run your .com job file and produce a log file
 
 
 >g09 < hexclethane.com | tee /home/$USER/gaussianwork/hexclethane.log
+
+
+##Here is a useful link for running test jobs with Gaussian:
+>http://www.gaussian.com/g_tech/g_ur/m_testjobs.htm
