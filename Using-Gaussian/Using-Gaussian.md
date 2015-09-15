@@ -14,7 +14,7 @@ The examples in this guide will use the hexclethane.com file. You can either:
 
 * Copy and paste the information into a blank file and name it hexclethane.com
 
-[click here hexclethane.com](/Using-Gaussian/hexclethane.com)
+[click here hexclethane.com](Using-Gaussian/hexclethane.com)
 
 
     
