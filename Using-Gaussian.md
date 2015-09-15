@@ -45,6 +45,7 @@ T5 = -125.0
 
 <p> You can automate this process to an extent by creating a simple script similar to the one below.</p>
 
+<strong>Example.sh</strong>
 <pre>
 
 #!/bin/bash
@@ -63,7 +64,8 @@ g09 &lt; hexclethane.com | tee /home/$USER/gaussianwork/hexclethane.log
 
 </pre>
 
-<p> This simple script when filled out with the appropriate user data will run your com file and place a copy of the log file into a directory of your choice. </p>
+<p> This simple script when filled out with the appropriate user data will run your com file and place a copy of the log file into a directory of your choice simply by using the sbatch command followed by your scripts name. </p>
+>sbatch example.sh
 
 
 
