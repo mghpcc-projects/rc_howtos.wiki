@@ -10,7 +10,7 @@ It is strongly reccomended to make a new directory before running tests
 
 The example in this guide will use the hexclethane.com file, you can copy and paste the code below into a file and save it as hexclethane.com to run the examples if desired.
 
-<strong>hexclethane.com</strong>
+<strong>[hexclethane.com](https://raw.githubusercontent.com/mghpcc-projects/rc_howtos/master/c3ddb/hexclethane.com)</strong>
     
 <pre>
 # HF/MP2 6-31g opt
