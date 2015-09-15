@@ -6,7 +6,7 @@ The following guides were created based on the tutorial found here:
 
 It is strongly reccomended to make a new directory before running tests 
 
->mkdir /home/$USER/gaussianwork && cd  home/$USER/gaussianwork
+>mkdir /home/$USER/gaussianwork && cd  /home/$USER/gaussianwork
 
 The example in this guide will use the hexclethane.com file, you can copy and paste the code below into a file and save it as hexclethane.com to run the examples if desired.
 
