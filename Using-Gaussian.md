@@ -45,7 +45,7 @@ T5 = -125.0
 
 <p> You can automate this process to an extent by creating a simple script similar to the one below.</p>
 
-<strong>Example.sh</strong>
+<strong>example.sh</strong>
 <pre>
 
 #!/bin/bash
