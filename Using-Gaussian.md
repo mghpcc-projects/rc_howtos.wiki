@@ -1,28 +1,18 @@
+#Getting Started 
 
 The following guides were created based on the tutorial found here:
 >www.uio.no/english/services/it/research/hpc/abel/help/software/Gaussian.html
-
-
-
-#Running Gaussian from a batch script
-
-Load the Gaussian Module for c3ddb
-You will need to add the gaussian module each time you login to c3ddb
-> module add c3ddb/gaussian
 
 
 It is strongly reccomended to make a new directory before running tests 
 
 >mkdir /home/$USER/gaussianwork && cd  home/$USER/gaussianwork
 
-The variable PGI_TERM needs to be unset or else it will cause script errors</p>
->unset PGI_TERM
-
 The example in this guide will use the hexclethane.com file, you can copy and paste the code below into a file and save it as hexclethane.com to run the examples if desired.
 
 <strong>hexclethane.com</strong>
     
-<pre><code> 
+<pre>
 # HF/MP2 6-31g opt
 
 Ethane
@@ -46,8 +36,10 @@ T3 = 185.0
 T4 = 125.0
 T5 = -125.0
 
-</code></pre>
+</pre>
 
+
+#Running Gaussian from a batch script
 
 <p>If you would rather run your own .com test then you will need to copy the .com file of your choice into your working directory, for this example we use the hexclethane.com file.</p>
 
@@ -60,12 +52,13 @@ T5 = -125.0
 #SBATCH --nodes=1
 #SBATCH --ntasks-per-node=8
 #SBATCH --job-name=myHexclethane
-#SBATCH --time=0:02:0
+#SBATCH --time=0:50:0
 #SBATCH --mem-per-cpu=1G
 #SBATCH --partition defq
 
-unset PGI_TERM
+
 module add c3ddb/gaussian
+unset PGI_TERM
 g09 &lt; hexclethane.com | tee /home/$USER/gaussianwork/hexclethane.log
 
 </pre>
@@ -76,6 +69,7 @@ g09 &lt; hexclethane.com | tee /home/$USER/gaussianwork/hexclethane.log
 
 
 #Running Gaussian in an interactive session 
+
 To run Gaussian, you will need to start up an interactive session via SLURM
 > srun --pty -N 1 --exclusive -p defq /bin/bash
 
@@ -84,21 +78,17 @@ Load the Gaussian Module for c3ddb
 You will need to add the gaussian module each time you login to c3ddb
 > module add c3ddb/gaussian
 
-
-It is strongly reccomended to make a new directory before running tests 
-
->mkdir /home/$USER/gaussianwork && cd  /home/$USER/gaussianwork
-
 The variable PGI_TERM needs to be unset or else it will cause script errors
 >unset PGI_TERM
 
 
-The example in this guide will use the hexclethane.com file show above.
+The example in this guide will use the hexclethane.com file shown above.
 
 Run your .com job file and produce a log file
 
 
 >g09 < hexclethane.com | tee /home/$USER/gaussianwork/hexclethane.log
+
 
 
 ##Here is a good reference for running Gaussian tests:
