@@ -39,36 +39,7 @@ T5 = -125.0
 </pre>
 
 
-#Running Gaussian from a batch script
-
-<p>If you would rather run your own .com test then you will need to copy the .com file of your choice into your working directory, for this example we use the hexclethane.com file.</p>
-
-<p> You can automate this process to an extent by creating a simple script similar to the one below.</p>
-
-<strong>example.sh</strong>
-<pre>
-
-#!/bin/bash
-
-#SBATCH --nodes=1
-#SBATCH --ntasks-per-node=8
-#SBATCH --job-name=myHexclethane
-#SBATCH --time=0:50:0
-#SBATCH --mem-per-cpu=1G
-#SBATCH --partition defq
-
-
-module add c3ddb/gaussian
-unset PGI_TERM
-g09 &lt; hexclethane.com | tee /home/$USER/gaussianwork/hexclethane.log
-
-</pre>
-
-<p> This simple script when filled out with the appropriate user data will run your com file and place a copy of the log file into a directory of your choice simply by using the sbatch command followed by your scripts name. </p>
->sbatch example.sh
-
-
-
+#
 
 #Running Gaussian in an interactive session 
 
@@ -90,6 +61,37 @@ Run your .com job file and produce a log file
 
 
 >g09 < hexclethane.com | tee /home/$USER/gaussianwork/hexclethane.log
+
+Running Gaussian from a batch script
+
+<p>If you would rather run your own .com test then you will need to copy the .com file of your choice into your working directory, for this example we use the hexclethane.com file.</p>
+
+<p> You can automate this process to an extent by creating a simple script similar to the one below.</p>
+
+<strong>testscript.sh</strong>
+<pre>
+
+#!/bin/bash
+
+#SBATCH --nodes=1
+#SBATCH --ntasks-per-node=8
+#SBATCH --job-name=myHexclethane
+#SBATCH --time=0:50:0
+#SBATCH --mem-per-cpu=1G
+#SBATCH --partition defq
+
+
+module add c3ddb/gaussian
+unset PGI_TERM
+g09 &lt; hexclethane.com | tee /home/$USER/gaussianwork/hexclethane.log
+
+</pre>
+
+<p> This simple script when filled out with the appropriate user data will run your com file and place a copy of the log file into a directory of your choice simply by using the sbatch command followed by your scripts name. </p>
+>sbatch testscript.sh
+
+
+
 
 
 
