@@ -77,7 +77,7 @@ Run your .com job file and produce a log file
 * Creating your own script by copying the script below and adjusting the relevant data.
 
 
-[click here gaussiantest.sh](gaussiantest.sh)
+[click here gaussiantest.sh](Using-Gaussian/gaussiantest.sh)
 <pre>
 
 #!/bin/bash
